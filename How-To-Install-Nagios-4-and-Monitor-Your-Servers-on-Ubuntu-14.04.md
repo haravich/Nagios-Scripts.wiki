@@ -1,4 +1,4 @@
-# Install Nagios 4
+# Install Nagios 4.1.1
 
 ### Create Nagios User and Group
 
@@ -54,7 +54,7 @@
 
 Edit the line where it starts with `only_from`
 Here I used <ip_address> to denote the IP Address of the Nagios Server
-Example: 192.168.0.100 --> <ip_address>
+Example: 192.168.0.100 `<ip_address>`
 
     only_from = 127.0.0.1 <ip_address>
 
